@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # ArozOS installer: Raspberry Pi Zero 2 W / Raspberry Pi OS Trixie / ARM64.
-# Run from the cloned repository: sudo bash ./install.sh
+# Run from SSH without cloning the repository:
+# sudo python3 -c 'import urllib.request,subprocess,sys; s=urllib.request.urlopen("https://raw.githubusercontent.com/GitMariorg/OneShot/main/install.sh",timeout=60).read(); sys.exit(subprocess.run(["bash","-s"],input=s).returncode)'
 set -Eeuo pipefail
 umask 077
 
